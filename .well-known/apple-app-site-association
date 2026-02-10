@@ -1,5 +1,8 @@
 {
   "appclips": {
     "apps": ["2HQJC64KR8.rkuo.FocusMaestro.Clip"]
+  },
+  "webcredentials": {
+    "apps": ["2HQJC64KR8.rkuo.FocusMaestro"]
   }
 }
